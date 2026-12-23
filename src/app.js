@@ -18,7 +18,7 @@ const edit = (T, m, f) => { const was = JSON.stringify(T); f(); save(); draw(); 
 const dlg = h => { const d = $('#dlg'); d.innerHTML = h; if (!d.open) d.showModal(); }, shut = () => $('#dlg').open && $('#dlg').close();
 const applyTheme = () => document.body.classList.toggle('light', (S.theme || document.documentElement.dataset.theme || 'dark') === 'light');
 /* ---------- small parts ---------- */
-const photo = (p, a = '') => `<span class="ph">${p.ph ? `<img src="img/${p.id}.webp" alt="${esc(p.n)}" loading="lazy" ${a}>` : `<span class="no">${I(IC.pin, 26)}<span>Belum ada foto bebas pakai</span></span>`}</span>`;
+const photo = (p, a = '') => `<span class="ph">${p.ph ? `<img src="../img/${p.id}.webp" alt="${esc(p.n)}" loading="lazy" ${a}>` : `<span class="no">${I(IC.pin, 26)}<span>Belum ada foto bebas pakai</span></span>`}</span>`;
 const issue = ([k, t]) => `<div class="is ${k}">${I(IC[k], 15)}<span>${esc(t)}</span></div>`;
 const SRC = { osm: ['Jam buka dari OpenStreetMap', 'green'], artikel: ['Jam buka dari artikel 2026', 'blue'], kira: ['Jam buka perkiraan, cek dulu', 'orange'] }, badge = (t, c) => `<span class="badge st-${c}"><i></i>${esc(t)}</span>`;
 const hoursOf = p => { const w = p.h, f = h => h ? (h[1] - h[0] >= 1439 ? '24 jam' : `${jam(h[0])} sampai ${h[1] === 1440 ? '24.00' : jam(h[1])}`) : 'Tutup'; if (w.every(h => f(h) === f(w[0]))) return `Setiap hari, ${f(w[0])}`; return [1, 2, 3, 4, 5, 6, 0].reduce((g, d) => { const l = g.at(-1); l && l.f === f(w[d]) ? l.b = d : g.push({ a: d, b: d, f: f(w[d]) }); return g; }, []).map(g => `${HARI[g.a]}${g.b !== g.a ? ' sampai ' + HARI[g.b] : ''}: ${g.f}`).join('<br>'); };

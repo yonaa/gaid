@@ -2,7 +2,9 @@
 
 A trip planner for Yogyakarta that builds days you can really follow. The interface is in Indonesian.
 
-Live: https://yonaa.github.io/gaid/
+Introduction: https://yonaa.github.io/gaid/
+
+Demo: https://yonaa.github.io/gaid/demo/
 
 **This is a demo.** Places, coordinates and roads are real. Hotels, places to eat, the travel agency and all prices are invented or estimated. Check opening hours and tickets with the official source before you go. Nothing is booked.
 
@@ -31,7 +33,7 @@ Five sections: a bar at the bottom on a phone, a rail at the side on a wide scre
 `data/*.txt` places, food and stays · `data/build.py` makes `src/data.js` · `src/engine.js` scheduling and cost · `src/app.js` interface
 
 ```sh
-./build.sh                                   # makes index.html; photos stay in img/
+./build.sh                                   # makes demo/index.html; photos stay in img/
 JSDOM_PATH=/path/to/jsdom node smoke.js      # click-through test
 JSDOM_PATH=/path/to/jsdom node smoke-density.js
 ```
