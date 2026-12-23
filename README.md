@@ -12,7 +12,7 @@ Live: https://yonaa.github.io/gaid/
 - **Schedule:** arranges the days and checks opening hours, closed days, travel time, lunch, sunset and how long the day gets. Places that do not fit are listed with the reason.
 - **Today:** running late or raining? See what each choice does to the rest of the day before you pick one.
 - **Cost:** estimate per person against your limit, with ways to save.
-- **Offer (`Penawaran`):** for travel agents. Add your name and margin, then send the customer a link to a branded page. The link holds the whole offer and needs no server. It carries the selling price, never the cost or margin.
+- **Offer (`Penawaran`):** for travel agents. Add your name, your own cost per item (or keep the example estimate) and margin, then send the customer a link to a branded page. The link holds the whole offer and needs no server. It carries the selling price, never the cost or margin.
 - **Research (`Riset`):** the tourism research behind it, and a business model you can adjust.
 
 ## How far to trust it
