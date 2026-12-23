@@ -1,0 +1,9 @@
+# id|nama|area|lat,lon|tarif per malam (ribu)|tipe|keterangan
+h1|Griya Kemuning|Prawirotaman|-7.8196,110.3712|420|Penginapan|Rumah tua dengan 9 kamar dan halaman teduh.
+h2|Hotel Lintang Tugu|Tugu|-7.7852,110.3661|690|Hotel|Lima menit jalan kaki ke Tugu dan stasiun.
+h3|Omah Sekar Malioboro|Malioboro|-7.7921,110.3625|560|Hotel|Di gang tenang, satu blok dari Malioboro.
+h4|Pondok Randu Asri|Kaliurang|-7.6120,110.4247|480|Vila|Vila keluarga di udara sejuk, kamar untuk empat orang.
+h5|Wisma Padma Boko|Prambanan|-7.7583,110.4871|510|Hotel|Sebagian kamar menghadap Candi Prambanan.
+h6|Joglo Tirta Menoreh|Borobudur|-7.6122,110.2096|640|Penginapan|Joglo di tepi sawah, dekat pintu Borobudur.
+h7|Hotel Arunika Seturan|Seturan|-7.7687,110.4087|470|Hotel|Dekat kampus dan jalan lingkar utara.
+h8|Pondok Segara Kidul|Gunungkidul|-8.1335,110.5790|390|Penginapan|Sepuluh menit ke Pantai Drini dan Kukup.

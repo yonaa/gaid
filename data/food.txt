@@ -1,0 +1,19 @@
+# id|nama|area|lat,lon|menu|jam|harga per orang (ribu)|keterangan
+f1|Gudeg Bu Tirah|Kota|-7.8051,110.3722|Gudeg|* 06:00-14:00|32|Gudeg kering, krecek, dan telur bebek.
+f2|Bakmi Jawa Pak Wagiman|Kota|-7.8142,110.3668|Bakmi Jawa|* 17:00-23:00|34|Dimasak satu per satu di atas anglo.
+f3|Warung Lodeh Ndalem|Kota|-7.8088,110.3581|Masakan rumahan|* 08:00-16:00|28|Prasmanan sayur lodeh, dekat Taman Sari.
+f4|Soto Kranggan Bu Yatmi|Kota|-7.7819,110.3652|Soto|* 06:30-14:30|25|Soto ayam bening dan tempe garit.
+f5|Angkringan Lor Rel|Kota|-7.7889,110.3642|Angkringan|* 17:00-24:00|22|Nasi kucing dan kopi arang.
+f6|Dapur Kotagede|Kota|-7.8270,110.3985|Masakan Jawa|* 10:00-21:00|65|Makan di pendopo joglo, menu untuk berbagi.
+f7|Ayam Goreng Mbok Sinem|Timur|-7.7560,110.4838|Ayam goreng|* 09:00-21:00|45|Ayam kampung goreng kremes.
+f8|Warung Sawah Plaosan|Timur|-7.7428,110.5012|Masakan rumahan|* 08:00-17:00|35|Meja di tepi sawah dengan pandangan ke candi.
+f9|Kopi Tebing Sore|Timur|-7.7790,110.5030|Kafe|* 10:00-22:00|55|Tempat menunggu matahari terbenam.
+f10|Jadah Tempe Mbah Karso|Utara|-7.6018,110.4282|Jajanan|* 07:00-17:00|24|Jadah ketan dan tempe bacem khas Kaliurang.
+f11|Sup Jamur Lereng|Utara|-7.6235,110.4230|Jamur|* 09:00-20:00|48|Serba jamur dari kebun sendiri.
+f12|Dapur Menoreh|Barat|-7.6068,110.2110|Masakan Jawa|* 07:00-20:00|52|Mangut lele dan sayur pakis.
+f13|Sate Klathak Pak Jarwo|Selatan|-7.8660,110.3890|Sate|* 11:00-23:00|55|Sate kambing dengan tusuk jeruji besi.
+f14|Warung Bakar Mina Depok|Selatan|-8.0135,110.2915|Ikan bakar|* 09:00-20:00|75|Ikan segar dari lelang pagi.
+f15|Pecel Pinus Bu Ngatinah|Selatan|-7.9290,110.4310|Pecel|* 07:00-17:00|27|Pecel daun turi di pinggir hutan pinus.
+f16|Belalang dan Lombok Ijo|Gunungkidul|-7.9620,110.6010|Lombok ijo|* 08:00-20:00|42|Sayur lombok ijo, nasi merah, dan belalang goreng.
+f17|Warung Segara Drini|Gunungkidul|-8.1368,110.5782|Ikan bakar|* 08:00-20:00|70|Ikan bakar dan kelapa muda di tepi pantai.
+f18|Kedai Karst Sundak|Gunungkidul|-8.1455,110.6070|Ikan bakar|* 08:00-20:00|65|Cumi hitam dan tumis kangkung.

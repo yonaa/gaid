@@ -1,0 +1,48 @@
+# id|nama|area|kategori|cari OSM (nama persis atau lat,lon)|jam (*=tiap hari, !1=tutup Senin, n=hari tertentu 0=Min)|sumber jam|durasi min,ideal|tiket dewasa,anak|luar 0-2|jalan 1-3|anak 1-3|waktu terbaik|pesan dulu|minat|wiki|keterangan
+kraton|Keraton Yogyakarta|Kota|Sejarah|Karaton Ngayogyakarta Hadiningrat|!1 08:30-14:30|osm|60,90|15,10|1|2|2|08:30-10:30|0|sejarah,budaya|Kraton Ngayogyakarta Hadiningrat|Istana sultan yang masih dihuni. Ada pertunjukan seni di pagi hari.
+tamansari|Taman Sari|Kota|Sejarah|Taman Sari Water Castle|* 09:00-15:00|osm|45,75|10,5|2|2|2|09:00-10:30|0|sejarah,budaya|Taman Sari (Yogyakarta)|Bekas taman air keraton, dengan lorong bawah tanah dan kampung di sekelilingnya.
+kereta|Museum Kereta Keraton|Kota|Museum|Museum Kereta Karaton|!1 08:00-15:00;6 08:00-12:00|osm|30,40|15,10|0|1|2||0|sejarah,budaya|Museum Kereta Keraton Yogyakarta|Koleksi kereta kuda kerajaan, beberapa masih dipakai untuk upacara.
+sonobudoyo|Museum Sonobudoyo|Kota|Museum|Museum Sonobudoyo Unit I|!1 08:00-15:30;5 08:00-14:00|osm|45,75|10,5|0|1|2||0|sejarah,budaya,seni|Sonobudoyo Museum|Wayang, keris, topeng, dan batik di tepi Alun-alun Utara.
+vredeburg|Benteng Vredeburg|Kota|Museum|Benteng Vredeburg|!1 08:00-16:00|kira|45,75|15,10|1|2|3||0|sejarah,keluarga|Fort Vredeburg|Benteng Belanda di ujung Malioboro, kini museum perjuangan dengan diorama.
+malioboro|Jalan Malioboro|Kota|Jalan kaki|-7.7930,110.3657|* 00:00-24:00|osm|45,90|0,0|2|2|2|16:30-21:00|0|belanja,kuliner|Malioboro Street|Jalan paling ramai di Yogyakarta: toko batik, musisi jalanan, dan andong.
+beringharjo|Pasar Beringharjo|Kota|Pasar|Pasar Bringharjo|* 05:00-17:00|osm|45,75|0,0|0|2|1|08:00-11:00|0|belanja,budaya,kuliner|Beringharjo Market|Pasar batik dan jajanan tradisional di sisi selatan Malioboro.
+tugu|Tugu Yogyakarta|Kota|Landmark|Tugu Pal Putih Yogyakarta|* 00:00-24:00|osm|15,25|0,0|2|1|1|17:30-22:00|0|sejarah|Tugu Yogyakarta|Penanda kota sejak abad ke-18. Paling enak difoto malam hari.
+alunkidul|Alun-alun Kidul|Kota|Taman|-7.8118,110.3632|* 00:00-24:00|osm|30,60|0,0|2|1|3|17:30-22:00|0|keluarga,kuliner|Alun-alun Kidul (Yogyakarta)|Lapangan di selatan keraton. Coba berjalan di antara dua beringin dengan mata tertutup.
+ngasem|Pasar Ngasem|Kota|Pasar|Pasar Ngasem|* 05:00-13:00|osm|30,50|0,0|0|1|2|06:00-09:00|0|kuliner,belanja|Pasar Ngasem|Sarapan jajanan pasar, beberapa langkah dari Taman Sari.
+tamanpintar|Taman Pintar|Kota|Keluarga|-7.8008,110.3676|!1 08:30-16:00|kira|90,150|25,20|0|2|3||0|keluarga|Taman Pintar|Pusat sains interaktif untuk anak, dekat Malioboro.
+gembiraloka|Kebun Binatang Gembira Loka|Kota|Keluarga|Kebun Binatang Gembira Loka|* 07:30-17:00|osm|120,180|60,60|2|3|3|08:00-10:30|0|keluarga,alam|Gembira Loka Zoo|Kebun binatang di tepi Kali Gajah Wong, teduh dan luas.
+affandi|Museum Affandi|Kota|Museum|Affandi Museum|* 09:00-16:00|osm|45,75|50,25|0|1|2||0|seni|Affandi Museum|Rumah dan galeri pelukis Affandi, dengan atap berbentuk daun pisang.
+monjali|Monumen Jogja Kembali|Kota|Museum|Monumen Jogja Kembali|!1 08:00-16:00|kira|60,90|15,15|0|2|3||0|sejarah,keluarga|Monumen Jogja Kembali|Museum berbentuk kerucut tentang kembalinya Yogyakarta pada 1949.
+dirgantara|Museum Dirgantara Mandala|Kota|Museum|Museum Pusat TNI-AU Dirgantara Mandala|* 08:00-16:00|osm|60,90|10,10|0|2|3||0|sejarah,keluarga|Dirgantara Mandala Museum|Puluhan pesawat asli dalam satu hanggar besar.
+sandi|Museum Sandi|Kota|Museum|Museum Sandi|!1 09:00-15:00|osm|40,60|0,0|0|1|3||0|sejarah,keluarga|Museum Sandi|Museum kode rahasia dengan permainan memecahkan sandi.
+kotagede|Kotagede|Kota|Jalan kaki|Pasar Legi Kotagede|* 07:00-17:00|kira|60,90|0,0|2|2|1|08:00-10:30|0|sejarah,budaya,belanja|Kotagede|Kota lama Mataram: gang sempit, rumah joglo, dan perajin perak.
+prambanan|Candi Prambanan|Timur|Candi|Candi Prambanan|* 06:30-17:00|artikel|90,120|50,25|2|2|2|15:00-17:00|0|sejarah,budaya|Prambanan|Kompleks candi Hindu terbesar di Indonesia, warisan dunia UNESCO.
+sewu|Candi Sewu|Timur|Candi|Candi Sewu|* 06:30-17:00|kira|30,45|0,0|2|2|1||0|sejarah|Sewu|Candi Buddha besar di dalam kawasan Prambanan. Sudah termasuk tiket Prambanan.
+plaosan|Candi Plaosan|Timur|Candi|Candi Plaosan Lor|* 07:00-17:00|kira|30,45|5,3|2|1|1|15:30-17:00|0|sejarah|Plaosan|Candi kembar di tengah sawah, jauh lebih sepi dari Prambanan.
+ratuboko|Situs Ratu Boko|Timur|Candi|-7.7706,110.4894|* 06:30-17:00|kira|60,90|40,20|2|3|1|sunset|0|sejarah,alam|Ratu Boko|Reruntuhan istana di atas bukit, terkenal saat matahari terbenam.
+breksi|Tebing Breksi|Timur|Pemandangan|Tebing Breksi|* 07:00-22:00;1 07:00-18:00|osm|45,75|10,5|2|2|2|sunset|0|alam,keluarga|Tebing Breksi|Bekas tambang batu dengan pahatan raksasa dan pandangan ke Merapi.
+ijo|Candi Ijo|Timur|Candi|-7.7839,110.5118|* 07:00-17:30|kira|30,45|7,5|2|2|1|sunset|0|sejarah,alam|Ijo Temple|Candi tertinggi letaknya di Yogyakarta, sekitar 400 meter di atas laut.
+sambisari|Candi Sambisari|Timur|Candi|Candi Sambisari|* 07:00-17:00|kira|30,45|7,5|2|1|2||0|sejarah|Sambisari|Candi yang terkubur abu gunung, enam meter di bawah permukaan tanah.
+kalasan|Candi Kalasan|Timur|Candi|-7.7673,110.4723|* 07:00-17:00|kira|20,30|7,5|2|1|1||0|sejarah|Kalasan|Candi Buddha abad ke-8 dengan pahatan yang halus.
+ullen|Museum Ullen Sentalu|Utara|Museum|Museum Ullen Sentalu|!1 08:30-16:00|kira|60,75|50,30|0|2|1||0|seni,budaya,sejarah|Ullen Sentalu|Tur berpemandu tentang putri keraton Jawa, di hutan Kaliurang yang sejuk.
+kaliurang|Kaliurang|Utara|Alam|-7.5950,110.4300|* 07:00-17:00|kira|60,90|10,5|2|2|3|08:00-11:00|0|alam,keluarga|Kaliurang|Kawasan sejuk di kaki Merapi, cocok untuk jalan santai.
+sisaharta|Museum Sisa Hartaku|Utara|Museum|Museum Mini Merapi Sisa Hartaku|* 06:00-18:00|osm|25,40|5,5|1|1|2||0|sejarah,alam|Museum Sisa Hartaku|Rumah yang hancur oleh erupsi 2010, dibiarkan apa adanya.
+jip|Jip lereng Merapi|Utara|Petualangan|TLCN Jeep Tour Merapi|* 05:00-17:00|kira|90,120|120,120|2|1|2|05:00-10:00|1|alam|Mount Merapi|Naik jip menyusuri jalur lahar. Harga dihitung per orang.
+borobudur|Candi Borobudur|Barat|Candi|Borobudur|* 06:30-16:30|artikel|120,150|50,25|2|3|2|06:30-09:30|0|sejarah,budaya|Borobudur|Candi Buddha terbesar di dunia. Naik ke struktur candi perlu tiket berjam khusus.
+mendut|Candi Mendut|Barat|Candi|Candi Mendut|* 07:00-17:00|kira|20,30|10,5|2|1|1||0|sejarah|Mendut|Candi kecil dengan arca Buddha setinggi tiga meter di dalamnya.
+pawon|Candi Pawon|Barat|Candi|Candi Pawon|* 07:00-17:00|kira|15,20|5,3|2|1|1||0|sejarah|Pawon|Candi mungil yang segaris lurus dengan Mendut dan Borobudur.
+setumbu|Punthuk Setumbu|Barat|Pemandangan|-7.6076,110.1812|* 04:00-17:00|kira|60,90|30,20|2|3|1|sunrise|0|alam|Punthuk Setumbu|Bukit untuk melihat matahari terbit di atas kabut Borobudur.
+parangtritis|Pantai Parangtritis|Selatan|Pantai|Pantai Parangtritis|* 00:00-24:00|osm|60,90|15,10|2|1|2|sunset|0|pantai,alam|Parangtritis|Pantai pasir hitam yang luas. Ombaknya kuat, jangan berenang.
+gumukpasir|Gumuk Pasir Parangkusumo|Selatan|Alam|Taman Gumuk Pasir|* 07:00-18:00|kira|45,60|10,5|2|2|3|15:30-17:30|0|alam,keluarga|Gumuk Pasir Parangkusumo|Bukit pasir langka di Asia Tenggara. Bisa berseluncur pasir.
+depok|Pantai Depok|Selatan|Pantai|Pantai Depok|* 07:00-20:00|kira|45,75|10,5|2|1|2||0|pantai,kuliner|Pantai Depok|Pasar ikan di tepi pantai. Pilih ikannya, lalu dimasak di warung.
+mangunan|Kebun Buah Mangunan|Selatan|Pemandangan|Kebun Buah Mangunan|* 05:00-17:00|kira|45,75|10,5|2|2|2|05:30-08:00|0|alam|Kebun Buah Mangunan|Lautan kabut pagi di atas lembah Kali Oya.
+pengger|Hutan Pinus Pengger|Selatan|Alam|Pinnus Pengger|* 08:00-21:00|kira|45,60|10,5|2|2|3|sunset|0|alam,keluarga|Hutan Pinus Pengger|Hutan pinus dengan instalasi ranting dan pemandangan lampu kota.
+imogiri|Makam Raja Imogiri|Selatan|Sejarah|-7.9203,110.3947|0 10:00-13:00;1 10:00-13:00;5 13:30-16:00|kira|60,75|0,0|2|3|1||0|sejarah,budaya|Imogiri|Makam raja Mataram di puncak ratusan anak tangga. Wajib berpakaian adat.
+jomblang|Goa Jomblang|Gunungkidul|Petualangan|Goa Jomblang|* 08:30-14:00|kira|150,180|500,500|1|3|1|09:00-10:30|1|alam|Jomblang Cave|Turun dengan tali ke hutan purba. Cahaya masuk ke gua sekitar tengah hari.
+pindul|Goa Pindul|Gunungkidul|Petualangan|Goa Pindul|* 07:00-16:00|kira|60,90|50,50|1|1|3|07:30-10:00|0|alam,keluarga|Goa Pindul|Menyusuri sungai di dalam gua dengan ban.
+nglanggeran|Gunung Api Purba Nglanggeran|Gunungkidul|Alam|-7.8413,110.5421|* 06:00-18:00|kira|120,150|20,15|2|3|1|sunset|0|alam|Gunung Nglanggeran|Pendakian ringan ke puncak batu gunung api berusia puluhan juta tahun.
+baron|Pantai Baron|Gunungkidul|Pantai|Pantai Baron|* 00:00-24:00|osm|45,60|15,10|2|1|2||0|pantai,kuliner|Pantai Baron|Teluk nelayan dengan sungai bawah tanah yang bermuara ke laut.
+kukup|Pantai Kukup|Gunungkidul|Pantai|Pantai Kukup|* 00:00-24:00|osm|45,60|15,10|2|1|3||0|pantai,keluarga|Pantai Kukup|Kolam karang dangkal penuh ikan kecil saat air surut.
+drini|Pantai Drini|Gunungkidul|Pantai|Pantai Drini|* 00:00-24:00|osm|60,90|15,10|2|1|3||0|pantai,keluarga|Pantai Drini|Laguna tenang di balik pulau karang, paling ramah untuk anak.
+indrayanti|Pantai Indrayanti|Gunungkidul|Pantai|Pantai Indrayanti|* 00:00-24:00|osm|60,90|15,10|2|1|2|sunset|0|pantai,kuliner|Pantai Indrayanti|Pasir putih dengan deretan warung makan.
+wediombo|Pantai Wediombo|Gunungkidul|Pantai|-8.1875,110.7070|* 00:00-24:00|osm|60,90|15,10|2|2|2|sunset|0|pantai,alam|Pantai Wediombo|Teluk lebar yang lebih sepi, menghadap matahari terbenam.
