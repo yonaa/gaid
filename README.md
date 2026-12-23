@@ -8,12 +8,16 @@ Live: https://yonaa.github.io/gaid/
 
 ## What it does
 
-- **Plan:** four short questions, then pick places one by one or from a list, with a reason for each suggestion.
-- **Schedule:** arranges the days and checks opening hours, closed days, travel time, lunch, sunset and how long the day gets. Places that do not fit are listed with the reason.
-- **Today:** running late or raining? See what each choice does to the rest of the day before you pick one.
-- **Cost:** estimate per person against your limit, with ways to save.
-- **Offer (`Penawaran`):** for travel agents. Add your name, your own cost per item (or keep the example estimate) and margin, then send the customer a link to a branded page. The link holds the whole offer and needs no server. It carries the selling price, never the cost or margin.
-- **Research (`Riset`):** the tourism research behind it, and a business model you can adjust.
+Five sections: a bar at the bottom on a phone, a rail at the side on a wide screen.
+
+- **Explore (`Jelajah`):** places that suit your trip, six ready-made plans, and search by name, area or interest.
+- **New plan:** one question per screen (where you stay, how long, who, what you like), then swipe suggested places, then a summary per day.
+- **Saved (`Simpanan`):** plans and places you kept. Saved places come first when you choose.
+- **Trip (`Perjalanan`):** the day as numbered steps beside a map with the same numbers. Tap a drive for the route parts, tap a photo for details. It checks opening hours, closed days, travel time, lunch, sunset and how long the day gets. Places that do not fit are listed with the reason. `Edit` shows every day in one list: drag to reorder, or tap the handle for more.
+  - **Today:** running late or raining? See what each choice does to the rest of the day before you pick one.
+  - **Cost:** estimate per person against your limit, with ways to save.
+- **Offers (`Penawaran`):** for travel agents. Add your name, your own cost per item (or keep the example estimate) and margin, then send the customer a link to a branded page. The link holds the whole offer and needs no server. It carries the selling price, never the cost or margin.
+- **You (`Kamu`):** your plans, things to check before you leave, display settings, photo credits, and the research and business model (`Riset`).
 
 ## How far to trust it
 
